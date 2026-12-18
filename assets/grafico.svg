@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="370" viewBox="0 0 980 370">
+<rect width="100%" height="100%" fill="#070b14"/>
+<text x="30" y="42" fill="#fff" font-size="26" font-family="sans-serif">ARA 1635 · Plate Tectonics Explorer — demo</text>
+<text x="30" y="90" fill="#dbeafe" font-size="15">drift_10myr_km</text><rect x="300" y="70" width="560.0" height="26" rx="8" fill="#f87171"/><text x="870.0" y="90" fill="#fff" font-size="15">550</text>
+<text x="30" y="142" fill="#dbeafe" font-size="15">time_to_close_myr</text><rect x="300" y="122" width="14.8" height="26" rx="8" fill="#fbbf24"/><text x="324.8" y="142" fill="#fff" font-size="15">14.5455</text>
+<text x="30" y="194" fill="#dbeafe" font-size="15">motion_mm_day</text><rect x="300" y="174" width="8.0" height="26" rx="8" fill="#f87171"/><text x="318.0" y="194" fill="#fff" font-size="15">0.1507</text>
+<text x="30" y="246" fill="#dbeafe" font-size="15">subduction_angle_proxy</text><rect x="300" y="226" width="54.0" height="26" rx="8" fill="#fbbf24"/><text x="364.0" y="246" fill="#fff" font-size="15">53</text>
+<text x="30" y="298" fill="#dbeafe" font-size="15">plate_cooling_index</text><rect x="300" y="278" width="8.0" height="26" rx="8" fill="#f87171"/><text x="318.0" y="298" fill="#fff" font-size="15">2.7429</text>
+</svg>
